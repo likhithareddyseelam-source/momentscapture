@@ -1,0 +1,44 @@
+# ========================
+# Eclipse Project Files
+# ========================
+.classpath
+.project
+.settings/
+.metadata/
+
+# ========================
+# Build Output
+# ========================
+build/
+bin/
+out/
+*.class
+
+# ========================
+# Web Content (compiled)
+# ========================
+WebContent/WEB-INF/classes/
+WebContent/WEB-INF/lib/
+
+# ========================
+# Java / Maven / Gradle
+# ========================
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+target/
+
+# ========================
+# IDE & OS Files
+# ========================
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
